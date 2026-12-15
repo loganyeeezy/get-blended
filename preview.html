@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Get Blended | Preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" />
+<!-- Styles compiled from the app's Tailwind theme (app/globals.css) so this file works offline. -->
+<style>/*! tailwindcss v4.3.5 | MIT License | https://tailwindcss.com */
+@layer properties{@supports (((-webkit-hyphens:none)) and (not (margin-trim:block))) or ((-moz-orient:inline) and (not (color:rgb(from red r g b)))){*,:before,:after,::backdrop{--tw-font-weight:initial;--tw-border-style:solid;--tw-space-y-reverse:0;--tw-divide-y-reverse:0;--tw-tracking:initial;--tw-leading:initial;--tw-backdrop-blur:initial;--tw-backdrop-brightness:initial;--tw-backdrop-contrast:initial;--tw-backdrop-grayscale:initial;--tw-backdrop-hue-rotate:initial;--tw-backdrop-invert:initial;--tw-backdrop-opacity:initial;--tw-backdrop-saturate:initial;--tw-backdrop-sepia:initial}}}@layer theme{:root,:host{--font-sans:"Geist", ui-sans-serif, system-ui, sans-serif;--font-mono:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;--color-white:#fff;--spacing:.25rem;--container-sm:24rem;--container-md:28rem;--container-xl:36rem;--container-2xl:42rem;--container-3xl:48rem;--container-4xl:56rem;--container-5xl:64rem;--container-6xl:72rem;--text-xs:.75rem;--text-xs--line-height:calc(1 / .75);--text-sm:.875rem;--text-sm--line-height:calc(1.25 / .875);--text-base:1rem;--text-base--line-height:calc(1.5 / 1);--text-lg:1.125rem;--text-lg--line-height:calc(1.75 / 1.125);--text-2xl:1.5rem;--text-2xl--line-height:calc(2 / 1.5);--text-3xl:1.875rem;--text-3xl--line-height:calc(2.25 / 1.875);--text-4xl:2.25rem;--text-4xl--line-height:calc(2.5 / 2.25);--text-5xl:3rem;--text-5xl--line-height:1;--text-6xl:3.75rem;--text-6xl--line-height:1;--text-8xl:6rem;--text-8xl--line-height:1;--font-weight-normal:400;--font-weight-medium:500;--font-weight-semibold:600;--font-weight-bold:700;--tracking-tighter:-.05em;--tracking-tight:-.025em;--tracking-wide:.025em;--radius-xl:.75rem;--radius-2xl:1rem;--default-transition-duration:.15s;--default-transition-timing-function:cubic-bezier(.4, 0, .2, 1);--default-font-family:"Geist", ui-sans-serif, system-ui, sans-serif;--default-mono-font-family:var(--font-mono);--color-background:var(--background);--color-foreground:var(--foreground);--color-muted:var(--muted);--color-line:var(--line);--color-soft:var(--soft);--color-accent:var(--accent);--color-accent-ink:var(--accent-ink)}}@layer base{*,:after,:before,::backdrop{box-sizing:border-box;border:0 solid;margin:0;padding:0}::file-selector-button{box-sizing:border-box;border:0 solid;margin:0;padding:0}html,:host{-webkit-text-size-adjust:100%;tab-size:4;line-height:1.5;font-family:var(--default-font-family,-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji");font-feature-settings:var(--default-font-feature-settings,normal);font-variation-settings:var(--default-font-variation-settings,normal);-webkit-tap-highlight-color:transparent}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;-webkit-text-decoration:inherit;-webkit-text-decoration:inherit;-webkit-text-decoration:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,samp,pre{font-family:var(--default-mono-font-family,ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace);font-feature-settings:var(--default-mono-font-feature-settings,normal);font-variation-settings:var(--default-mono-font-variation-settings,normal);font-size:1em}small{font-size:80%}sub,sup{vertical-align:baseline;font-size:75%;line-height:0;position:relative}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}:-moz-focusring:where(:not(iframe)){outline:auto}progress{vertical-align:baseline}summary{display:list-item}ol,ul,menu{list-style:none}img,svg,video,canvas,audio,iframe,embed,object{vertical-align:middle;display:block}img,video{max-width:100%;height:auto}button,input,select,optgroup,textarea{font:inherit;font-feature-settings:inherit;font-variation-settings:inherit;letter-spacing:inherit;color:inherit;opacity:1;background-color:#0000;border-radius:0}::file-selector-button{font:inherit;font-feature-settings:inherit;font-variation-settings:inherit;letter-spacing:inherit;color:inherit;opacity:1;background-color:#0000;border-radius:0}:where(select:is([multiple],[size])) optgroup{font-weight:bolder}:where(select:is([multiple],[size])) optgroup option{padding-inline-start:20px}::file-selector-button{margin-inline-end:4px}::placeholder{opacity:1}@supports (not ((-webkit-appearance:-apple-pay-button))) or (contain-intrinsic-size:1px){::placeholder{color:currentColor}@supports (color:color-mix(in lab, red, red)){::placeholder{color:color-mix(in oklab, currentcolor 50%, transparent)}}}textarea{resize:vertical}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-date-and-time-value{min-height:1lh;text-align:inherit}::-webkit-datetime-edit{display:inline-flex}::-webkit-datetime-edit-fields-wrapper{padding:0}::-webkit-datetime-edit{padding-block:0}::-webkit-datetime-edit-year-field{padding-block:0}::-webkit-datetime-edit-month-field{padding-block:0}::-webkit-datetime-edit-day-field{padding-block:0}::-webkit-datetime-edit-hour-field{padding-block:0}::-webkit-datetime-edit-minute-field{padding-block:0}::-webkit-datetime-edit-second-field{padding-block:0}::-webkit-datetime-edit-millisecond-field{padding-block:0}::-webkit-datetime-edit-meridiem-field{padding-block:0}::-webkit-calendar-picker-indicator{line-height:1}:-moz-ui-invalid{box-shadow:none}button,input:where([type=button],[type=reset],[type=submit]){appearance:button}::file-selector-button{appearance:button}::-webkit-inner-spin-button{height:auto}::-webkit-outer-spin-button{height:auto}[hidden]:where(:not([hidden=until-found])){display:none!important}}@layer components;@layer utilities{.sticky{position:sticky}.top-0{top:0}.z-20{z-index:20}.-mx-5{margin-inline:calc(var(--spacing) * -5)}.mx-auto{margin-inline:auto}.mt-0\.5{margin-top:calc(var(--spacing) * .5)}.mt-1{margin-top:var(--spacing)}.mt-2{margin-top:calc(var(--spacing) * 2)}.mt-3{margin-top:calc(var(--spacing) * 3)}.mt-4{margin-top:calc(var(--spacing) * 4)}.mt-6{margin-top:calc(var(--spacing) * 6)}.mt-8{margin-top:calc(var(--spacing) * 8)}.mt-12{margin-top:calc(var(--spacing) * 12)}.mt-14{margin-top:calc(var(--spacing) * 14)}.label{margin-bottom:calc(var(--spacing) * 1.5);font-size:var(--text-sm);line-height:var(--tw-leading,var(--text-sm--line-height));--tw-font-weight:var(--font-weight-medium);font-weight:var(--font-weight-medium);display:block}.-mb-px{margin-bottom:-1px}.mb-1{margin-bottom:var(--spacing)}.mb-1\.5{margin-bottom:calc(var(--spacing) * 1.5)}.mb-3{margin-bottom:calc(var(--spacing) * 3)}.mb-4{margin-bottom:calc(var(--spacing) * 4)}.mb-5{margin-bottom:calc(var(--spacing) * 5)}.mb-6{margin-bottom:calc(var(--spacing) * 6)}.ml-1{margin-left:var(--spacing)}.ml-2{margin-left:calc(var(--spacing) * 2)}.btn-ghost{cursor:pointer;justify-content:center;align-items:center;gap:calc(var(--spacing) * 2);padding-inline:calc(var(--spacing) * 5);padding-block:calc(var(--spacing) * 2.5);font-size:var(--text-sm);line-height:var(--tw-leading,var(--text-sm--line-height));--tw-font-weight:var(--font-weight-semibold);font-weight:var(--font-weight-semibold);transition-property:color,background-color,border-color,outline-color,text-decoration-color,fill,stroke,--tw-gradient-from,--tw-gradient-via,--tw-gradient-to;transition-timing-function:var(--tw-ease,var(--default-transition-timing-function));transition-duration:var(--tw-duration,var(--default-transition-duration));border-style:var(--tw-border-style);border-width:1px;border-color:var(--line);background-color:var(--background);color:var(--foreground);border-radius:2147483647px;display:inline-flex}@media (hover:hover){.btn-ghost:hover{border-color:var(--foreground)}}.btn-accent{cursor:pointer;justify-content:center;align-items:center;gap:calc(var(--spacing) * 2);padding-inline:calc(var(--spacing) * 5);padding-block:calc(var(--spacing) * 2.5);font-size:var(--text-sm);line-height:var(--tw-leading,var(--text-sm--line-height));--tw-font-weight:var(--font-weight-semibold);font-weight:var(--font-weight-semibold);transition-property:color,background-color,border-color,outline-color,text-decoration-color,fill,stroke,--tw-gradient-from,--tw-gradient-via,--tw-gradient-to;transition-timing-function:var(--tw-ease,var(--default-transition-timing-function));transition-duration:var(--tw-duration,var(--default-transition-duration));background-color:var(--accent);color:var(--accent-ink);border-radius:2147483647px;display:inline-flex}@media (hover:hover){.btn-accent:hover{background-color:var(--foreground);color:var(--background)}}.btn-primary{cursor:pointer;justify-content:center;align-items:center;gap:calc(var(--spacing) * 2);padding-inline:calc(var(--spacing) * 5);padding-block:calc(var(--spacing) * 2.5);font-size:var(--text-sm);line-height:var(--tw-leading,var(--text-sm--line-height));--tw-font-weight:var(--font-weight-semibold);font-weight:var(--font-weight-semibold);transition-property:color,background-color,border-color,outline-color,text-decoration-color,fill,stroke,--tw-gradient-from,--tw-gradient-via,--tw-gradient-to;transition-timing-function:var(--tw-ease,var(--default-transition-timing-function));transition-duration:var(--tw-duration,var(--default-transition-duration));background-color:var(--foreground);color:var(--background);border-radius:2147483647px;display:inline-flex}@media (hover:hover){.btn-primary:hover{background-color:var(--accent);color:var(--accent-ink)}}.btn{cursor:pointer;justify-content:center;align-items:center;gap:calc(var(--spacing) * 2);padding-inline:calc(var(--spacing) * 5);padding-block:calc(var(--spacing) * 2.5);font-size:var(--text-sm);line-height:var(--tw-leading,var(--text-sm--line-height));--tw-font-weight:var(--font-weight-semibold);font-weight:var(--font-weight-semibold);transition-property:color,background-color,border-color,outline-color,text-decoration-color,fill,stroke,--tw-gradient-from,--tw-gradient-via,--tw-gradient-to;transition-timing-function:var(--tw-ease,var(--default-transition-timing-function));transition-duration:var(--tw-duration,var(--default-transition-duration));border-radius:2147483647px;display:inline-flex}.block{display:block}.flex{display:flex}.grid{display:grid}.inline{display:inline}.inline-block{display:inline-block}.inline-flex{display:inline-flex}.aspect-square{aspect-ratio:1}.h-3{height:calc(var(--spacing) * 3)}.h-4{height:calc(var(--spacing) * 4)}.h-7{height:calc(var(--spacing) * 7)}.h-9{height:calc(var(--spacing) * 9)}.min-h-screen{min-height:100vh}.input{border-radius:var(--radius-xl);border-style:var(--tw-border-style);border-width:1px;border-color:var(--line);background-color:var(--background);width:100%;padding-inline:calc(var(--spacing) * 3.5);padding-block:calc(var(--spacing) * 2.5);font-size:var(--text-sm);line-height:var(--tw-leading,var(--text-sm--line-height));transition-property:color,background-color,border-color,outline-color,text-decoration-color,fill,stroke,--tw-gradient-from,--tw-gradient-via,--tw-gradient-to;transition-timing-function:var(--tw-ease,var(--default-transition-timing-function));transition-duration:var(--tw-duration,var(--default-transition-duration));--tw-outline-style:none;outline-style:none}.input::placeholder{color:var(--muted)}.input:focus{border-color:var(--foreground)}.w-3{width:calc(var(--spacing) * 3)}.w-4{width:calc(var(--spacing) * 4)}.w-7{width:calc(var(--spacing) * 7)}.w-9{width:calc(var(--spacing) * 9)}.w-20{width:calc(var(--spacing) * 20)}.w-32{width:calc(var(--spacing) * 32)}.w-36{width:calc(var(--spacing) * 36)}.w-\[4\.75rem\]{width:4.75rem}.w-full{width:100%}.max-w-2xl{max-width:var(--container-2xl)}.max-w-3xl{max-width:var(--container-3xl)}.max-w-4xl{max-width:var(--container-4xl)}.max-w-5xl{max-width:var(--container-5xl)}.max-w-6xl{max-width:var(--container-6xl)}.max-w-md{max-width:var(--container-md)}.max-w-sm{max-width:var(--container-sm)}.max-w-xl{max-width:var(--container-xl)}.min-w-0{min-width:0}.min-w-\[12rem\]{min-width:12rem}.min-w-\[14rem\]{min-width:14rem}.flex-1{flex:1}.shrink-0{flex-shrink:0}.cursor-not-allowed{cursor:not-allowed}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.items-end{align-items:flex-end}.items-start{align-items:flex-start}.justify-between{justify-content:space-between}.justify-center{justify-content:center}.gap-0\.5{gap:calc(var(--spacing) * .5)}.gap-1{gap:var(--spacing)}.gap-2{gap:calc(var(--spacing) * 2)}.gap-3{gap:calc(var(--spacing) * 3)}.gap-4{gap:calc(var(--spacing) * 4)}.gap-6{gap:calc(var(--spacing) * 6)}.gap-12{gap:calc(var(--spacing) * 12)}:where(.space-y-3>:not(:last-child)){--tw-space-y-reverse:0;margin-block-start:calc(calc(var(--spacing) * 3) * var(--tw-space-y-reverse));margin-block-end:calc(calc(var(--spacing) * 3) * calc(1 - var(--tw-space-y-reverse)))}:where(.space-y-4>:not(:last-child)){--tw-space-y-reverse:0;margin-block-start:calc(calc(var(--spacing) * 4) * var(--tw-space-y-reverse));margin-block-end:calc(calc(var(--spacing) * 4) * calc(1 - var(--tw-space-y-reverse)))}:where(.space-y-6>:not(:last-child)){--tw-space-y-reverse:0;margin-block-start:calc(calc(var(--spacing) * 6) * var(--tw-space-y-reverse));margin-block-end:calc(calc(var(--spacing) * 6) * calc(1 - var(--tw-space-y-reverse)))}:where(.space-y-8>:not(:last-child)){--tw-space-y-reverse:0;margin-block-start:calc(calc(var(--spacing) * 8) * var(--tw-space-y-reverse));margin-block-end:calc(calc(var(--spacing) * 8) * calc(1 - var(--tw-space-y-reverse)))}:where(.divide-y>:not(:last-child)){--tw-divide-y-reverse:0;border-bottom-style:var(--tw-border-style);border-top-style:var(--tw-border-style);border-top-width:calc(1px * var(--tw-divide-y-reverse));border-bottom-width:calc(1px * calc(1 - var(--tw-divide-y-reverse)))}:where(.divide-line>:not(:last-child)){border-color:var(--line)}.truncate{text-overflow:ellipsis;white-space:nowrap;overflow:hidden}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.card{border-radius:var(--radius-2xl);border-style:var(--tw-border-style);border-width:1px;border-color:var(--line);background-color:var(--background);padding:calc(var(--spacing) * 5)}.rounded-2xl{border-radius:var(--radius-2xl)}.rounded-full{border-radius:2147483647px}.rounded-xl{border-radius:var(--radius-xl)}.border{border-style:var(--tw-border-style);border-width:1px}.border-t{border-top-style:var(--tw-border-style);border-top-width:1px}.border-b{border-bottom-style:var(--tw-border-style);border-bottom-width:1px}.border-b-2{border-bottom-style:var(--tw-border-style);border-bottom-width:2px}.border-dashed{--tw-border-style:dashed;border-style:dashed}.border-accent{border-color:var(--accent)}.border-foreground{border-color:var(--foreground)}.border-line{border-color:var(--line)}.border-transparent{border-color:#0000}.bg-accent{background-color:var(--accent)}.bg-background,.bg-background\/90{background-color:var(--background)}@supports (color:color-mix(in lab, red, red)){.bg-background\/90{background-color:color-mix(in oklab, var(--background) 90%, transparent)}}.bg-foreground{background-color:var(--foreground)}.bg-soft{background-color:var(--soft)}.fill-accent{fill:var(--accent)}.fill-line{fill:var(--line)}.p-4{padding:calc(var(--spacing) * 4)}.p-5{padding:calc(var(--spacing) * 5)}.btn-sm{padding-inline:calc(var(--spacing) * 3.5);padding-block:calc(var(--spacing) * 1.5);font-size:var(--text-xs);line-height:var(--tw-leading,var(--text-xs--line-height))}.px-2{padding-inline:calc(var(--spacing) * 2)}.px-2\.5{padding-inline:calc(var(--spacing) * 2.5)}.px-3{padding-inline:calc(var(--spacing) * 3)}.px-3\.5{padding-inline:calc(var(--spacing) * 3.5)}.px-4{padding-inline:calc(var(--spacing) * 4)}.px-5{padding-inline:calc(var(--spacing) * 5)}.px-7{padding-inline:calc(var(--spacing) * 7)}.py-0\.5{padding-block:calc(var(--spacing) * .5)}.py-1{padding-block:var(--spacing)}.py-1\.5{padding-block:calc(var(--spacing) * 1.5)}.py-2{padding-block:calc(var(--spacing) * 2)}.py-2\.5{padding-block:calc(var(--spacing) * 2.5)}.py-3{padding-block:calc(var(--spacing) * 3)}.py-3\.5{padding-block:calc(var(--spacing) * 3.5)}.py-6{padding-block:calc(var(--spacing) * 6)}.py-8{padding-block:calc(var(--spacing) * 8)}.py-10{padding-block:calc(var(--spacing) * 10)}.py-12{padding-block:calc(var(--spacing) * 12)}.py-16{padding-block:calc(var(--spacing) * 16)}.py-20{padding-block:calc(var(--spacing) * 20)}.pt-6{padding-top:calc(var(--spacing) * 6)}.pt-8{padding-top:calc(var(--spacing) * 8)}.pt-14{padding-top:calc(var(--spacing) * 14)}.pb-2{padding-bottom:calc(var(--spacing) * 2)}.pb-16{padding-bottom:calc(var(--spacing) * 16)}.text-center{text-align:center}.text-left{text-align:left}.text-right{text-align:right}.font-sans{font-family:Geist,ui-sans-serif,system-ui,sans-serif}.eyebrow{font-size:var(--text-xs);line-height:var(--tw-leading,var(--text-xs--line-height));--tw-font-weight:var(--font-weight-semibold);font-weight:var(--font-weight-semibold);--tw-tracking:.18em;letter-spacing:.18em;color:var(--muted);text-transform:uppercase}.h1{font-size:var(--text-4xl);line-height:var(--tw-leading,var(--text-4xl--line-height));--tw-font-weight:var(--font-weight-bold);font-weight:var(--font-weight-bold);--tw-tracking:var(--tracking-tight);letter-spacing:var(--tracking-tight)}@media (min-width:40rem){.h1{font-size:var(--text-5xl);line-height:var(--tw-leading,var(--text-5xl--line-height))}}.h2{font-size:var(--text-2xl);line-height:var(--tw-leading,var(--text-2xl--line-height));--tw-font-weight:var(--font-weight-bold);font-weight:var(--font-weight-bold);--tw-tracking:var(--tracking-tight);letter-spacing:var(--tracking-tight)}@media (min-width:40rem){.h2{font-size:var(--text-3xl);line-height:var(--tw-leading,var(--text-3xl--line-height))}}.text-2xl{font-size:var(--text-2xl);line-height:var(--tw-leading,var(--text-2xl--line-height))}.text-4xl{font-size:var(--text-4xl);line-height:var(--tw-leading,var(--text-4xl--line-height))}.text-6xl{font-size:var(--text-6xl);line-height:var(--tw-leading,var(--text-6xl--line-height))}.text-base{font-size:var(--text-base);line-height:var(--tw-leading,var(--text-base--line-height))}.text-lg{font-size:var(--text-lg);line-height:var(--tw-leading,var(--text-lg--line-height))}.text-sm{font-size:var(--text-sm);line-height:var(--tw-leading,var(--text-sm--line-height))}.text-xs{font-size:var(--text-xs);line-height:var(--tw-leading,var(--text-xs--line-height))}.leading-\[0\.95\]{--tw-leading:.95;line-height:.95}.font-bold{--tw-font-weight:var(--font-weight-bold);font-weight:var(--font-weight-bold)}.font-medium{--tw-font-weight:var(--font-weight-medium);font-weight:var(--font-weight-medium)}.font-normal{--tw-font-weight:var(--font-weight-normal);font-weight:var(--font-weight-normal)}.font-semibold{--tw-font-weight:var(--font-weight-semibold);font-weight:var(--font-weight-semibold)}.tracking-\[0\.18em\]{--tw-tracking:.18em;letter-spacing:.18em}.tracking-tight{--tw-tracking:var(--tracking-tight);letter-spacing:var(--tracking-tight)}.tracking-tighter{--tw-tracking:var(--tracking-tighter);letter-spacing:var(--tracking-tighter)}.tracking-wide{--tw-tracking:var(--tracking-wide);letter-spacing:var(--tracking-wide)}.text-accent{color:var(--accent)}.text-accent-ink{color:var(--accent-ink)}.text-background{color:var(--background)}.text-foreground{color:var(--foreground)}.text-muted{color:var(--muted)}.text-white\/80{color:#fffc}@supports (color:color-mix(in lab, red, red)){.text-white\/80{color:color-mix(in oklab, var(--color-white) 80%, transparent)}}.uppercase{text-transform:uppercase}.line-through{text-decoration-line:line-through}.underline{text-decoration-line:underline}.underline-offset-4{text-underline-offset:4px}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.accent-\[var\(--accent\)\]{accent-color:var(--accent)}.opacity-0{opacity:0}.opacity-50{opacity:.5}.opacity-70{opacity:.7}.backdrop-blur{--tw-backdrop-blur:blur(8px);-webkit-backdrop-filter:var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, );backdrop-filter:var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, )}.transition-colors{transition-property:color,background-color,border-color,outline-color,text-decoration-color,fill,stroke,--tw-gradient-from,--tw-gradient-via,--tw-gradient-to;transition-timing-function:var(--tw-ease,var(--default-transition-timing-function));transition-duration:var(--tw-duration,var(--default-transition-duration))}.transition-opacity{transition-property:opacity;transition-timing-function:var(--tw-ease,var(--default-transition-timing-function));transition-duration:var(--tw-duration,var(--default-transition-duration))}.outline-none{--tw-outline-style:none;outline-style:none}@media (hover:hover){:is(:where(.group):hover .group-hover\:opacity-100){opacity:1}}.file\:mr-3::file-selector-button{margin-right:calc(var(--spacing) * 3)}.file\:rounded-full::file-selector-button{border-radius:2147483647px}.file\:border-0::file-selector-button{border-style:var(--tw-border-style);border-width:0}.file\:bg-foreground::file-selector-button{background-color:var(--foreground)}.file\:px-4::file-selector-button{padding-inline:calc(var(--spacing) * 4)}.file\:py-2::file-selector-button{padding-block:calc(var(--spacing) * 2)}.file\:text-sm::file-selector-button{font-size:var(--text-sm);line-height:var(--tw-leading,var(--text-sm--line-height))}.file\:font-semibold::file-selector-button{--tw-font-weight:var(--font-weight-semibold);font-weight:var(--font-weight-semibold)}.file\:text-background::file-selector-button{color:var(--background)}.placeholder\:text-muted::placeholder{color:var(--muted)}@media (hover:hover){.hover\:border-accent:hover{border-color:var(--accent)}.hover\:border-foreground:hover{border-color:var(--foreground)}.hover\:bg-accent:hover{background-color:var(--accent)}.hover\:bg-foreground:hover{background-color:var(--foreground)}.hover\:bg-soft:hover{background-color:var(--soft)}.hover\:bg-white\/15:hover{background-color:#ffffff26}@supports (color:color-mix(in lab, red, red)){.hover\:bg-white\/15:hover{background-color:color-mix(in oklab, var(--color-white) 15%, transparent)}}.hover\:text-accent:hover{color:var(--accent)}.hover\:text-foreground:hover{color:var(--foreground)}}@media (min-width:40rem){.sm\:col-span-4{grid-column:span 4/span 4}.sm\:mx-0{margin-inline:0}.sm\:w-auto{width:auto}.sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.sm\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.sm\:grid-cols-5{grid-template-columns:repeat(5,minmax(0,1fr))}.sm\:grid-cols-\[1fr_6rem_6rem_4rem\]{grid-template-columns:1fr 6rem 6rem 4rem}.sm\:flex-row{flex-direction:row}.sm\:flex-wrap{flex-wrap:wrap}.sm\:items-center{align-items:center}.sm\:justify-between{justify-content:space-between}.sm\:gap-2{gap:calc(var(--spacing) * 2)}.sm\:px-0{padding-inline:0}.sm\:px-10{padding-inline:calc(var(--spacing) * 10)}.sm\:pt-24{padding-top:calc(var(--spacing) * 24)}.sm\:text-8xl{font-size:var(--text-8xl);line-height:var(--tw-leading,var(--text-8xl--line-height))}}@media (min-width:48rem){.md\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.md\:grid-cols-6{grid-template-columns:repeat(6,minmax(0,1fr))}.md\:grid-cols-\[1fr_300px\]{grid-template-columns:1fr 300px}.md\:grid-cols-\[1fr_320px\]{grid-template-columns:1fr 320px}}}:root{--background:#fff;--foreground:#1d1f21;--muted:#5e6a71;--line:#dfe2e4;--soft:#f3f4f5;--accent:#981e32;--accent-ink:#fff}body{background:var(--background);color:var(--foreground)}@property --tw-font-weight{syntax:"*";inherits:false}@property --tw-border-style{syntax:"*";inherits:false;initial-value:solid}@property --tw-space-y-reverse{syntax:"*";inherits:false;initial-value:0}@property --tw-divide-y-reverse{syntax:"*";inherits:false;initial-value:0}@property --tw-tracking{syntax:"*";inherits:false}@property --tw-leading{syntax:"*";inherits:false}@property --tw-backdrop-blur{syntax:"*";inherits:false}@property --tw-backdrop-brightness{syntax:"*";inherits:false}@property --tw-backdrop-contrast{syntax:"*";inherits:false}@property --tw-backdrop-grayscale{syntax:"*";inherits:false}@property --tw-backdrop-hue-rotate{syntax:"*";inherits:false}@property --tw-backdrop-invert{syntax:"*";inherits:false}@property --tw-backdrop-opacity{syntax:"*";inherits:false}@property --tw-backdrop-saturate{syntax:"*";inherits:false}@property --tw-backdrop-sepia{syntax:"*";inherits:false}</style>
+</head>
+<body class="flex min-h-screen flex-col font-sans antialiased">
+
+<div class="bg-foreground px-5 py-2 text-center text-xs text-background">
+  Preview with sample data. Nothing is saved. View as:
+  <button data-role="guest" class="role ml-2 rounded-full px-2.5 py-0.5 font-semibold">Visitor</button>
+  <button data-role="customer" class="role rounded-full px-2.5 py-0.5 font-semibold">Customer</button>
+  <button data-role="admin" class="role rounded-full px-2.5 py-0.5 font-semibold">Barber</button>
+</div>
+
+<header class="sticky top-0 z-20 border-b border-line bg-background/90 backdrop-blur">
+  <nav class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-3.5">
+    <a href="#home" class="flex items-center gap-2 text-lg font-bold tracking-tight">
+      <span class="inline-block h-3 w-3 rounded-full bg-accent"></span>Get Blended
+    </a>
+    <div id="nav" class="flex items-center gap-1 text-sm sm:gap-2"></div>
+  </nav>
+</header>
+
+<main id="app" class="flex-1"></main>
+
+<footer class="border-t border-line">
+  <div class="mx-auto flex max-w-6xl flex-col gap-2 px-5 py-8 text-sm text-muted sm:flex-row sm:items-center sm:justify-between">
+    <p><span class="font-semibold text-foreground">Get Blended</span> · Austin, TX · Pay in person</p>
+    <p class="font-medium text-foreground">Made for MIS325</p>
+  </div>
+</footer>
+
+<script>
+// ---------------- sample data
+const WEEKDAYS = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+const services = [
+  { id: "s1", name: "Classic Cut", description: "Scissor or clipper cut, styled and finished.", duration: 30, price: 30 },
+  { id: "s2", name: "Skin Fade", description: "Fade down to the skin, blended clean, lined up.", duration: 45, price: 40 },
+  { id: "s3", name: "Cut + Beard", description: "Any haircut plus a beard shape-up with hot towel.", duration: 60, price: 50 },
+  { id: "s4", name: "Beard Trim", description: "Beard shaped, lined and conditioned.", duration: 20, price: 15 },
+  { id: "s5", name: "Kids Cut", description: "For ages 12 and under.", duration: 30, price: 25 },
+];
+const hours = { 0:null, 1:null, 2:[600,1140], 3:[600,1140], 4:[600,1140], 5:[600,1140], 6:[540,1020] };
+const reviews = [
+  { name: "Marcus T.", rating: 5, comment: "Cleanest fade I've had in Austin. Booked my next one before I left." },
+  { name: "Diego R.", rating: 5, comment: "On time, quick, and the lineup is perfect." },
+  { name: "Jordan K.", rating: 4, comment: "Great cut. Parking is a little tight but worth it." },
+];
+const gallery = ["Low taper fade", "Mid skin fade", "Textured crop", "Beard shape-up", "Burst fade", "Classic side part"];
+const today = new Date(); today.setHours(12,0,0,0);
+const day = (n) => { const d = new Date(today); d.setDate(d.getDate()+n); return d; };
+const at = (d, min) => { const x = new Date(d); x.setHours(Math.floor(min/60), min%60, 0, 0); return x; };
+const nextOpen = (from) => { let n = from; while (!hours[day(n).getDay()]) n++; return n; };
+const blocked = new Set([nextOpen(9)]);
+
+let state = {
+  role: "customer", service: null, date: null, time: null, banner: null, adminTab: "bookings", reviewed: false,
+  upcoming: [{ id: "a1", service: services[1], start: at(day(nextOpen(2)), 660), note: "Keep the top long" }],
+};
+
+// ---------------- helpers
+const $ = (s) => document.querySelector(s);
+const money = (n) => "$" + n;
+const fmtTime = (d) => d.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" });
+const fmtDay = (d, short) => d.toLocaleDateString("en-US", short ? { weekday: "short", month: "short", day: "numeric" } : { weekday: "long", month: "long", day: "numeric" });
+const fmtDT = (d) => fmtDay(d, true) + ", " + fmtTime(d);
+const clock = (m) => fmtTime(at(today, m));
+const stars = (r) => `<span class="inline-flex gap-0.5">${[1,2,3,4,5].map(i => `<svg viewBox="0 0 20 20" class="h-4 w-4 ${i <= Math.round(r) ? "fill-accent" : "fill-line"}"><path d="M10 1.5l2.6 5.3 5.9.9-4.25 4.1 1 5.8L10 14.9l-5.25 2.7 1-5.8L1.5 7.7l5.9-.9L10 1.5z"/></svg>`).join("")}</span>`;
+const notice = () => state.banner ? `<p class="mb-6 rounded-xl bg-foreground px-4 py-3 text-sm text-background">${state.banner}</p>` : "";
+const avg = reviews.reduce((s, r) => s + r.rating, 0) / reviews.length;
+const tileColors = ["#981e32","#5e6a71","#1d1f21","#a7b0b5","#6d1524","#3d454a"];
+
+function slotsFor(dIndex, duration) {
+  const h = hours[day(dIndex).getDay()];
+  if (!h || blocked.has(dIndex)) return [];
+  const taken = [[h[0]+60, h[0]+105], [h[0]+240, h[0]+300]]; // a couple of sample bookings
+  const out = [];
+  for (let m = h[0]; m + duration <= h[1]; m += 15) {
+    if (dIndex === 0 && at(today, m) <= new Date()) continue;
+    if (!taken.some(([s, e]) => m < e && m + duration > s)) out.push(m);
+  }
+  return out;
+}
+
+// ---------------- screens
+const screens = {
+  home() {
+    return `
+    <section class="mx-auto max-w-6xl px-5 pb-16 pt-14 sm:pt-24">
+      <p class="eyebrow">Solo barber · Austin, TX</p>
+      <h1 class="mt-4 max-w-4xl text-6xl font-bold leading-[0.95] tracking-tighter sm:text-8xl">Get <span class="text-accent">blended.</span></h1>
+      <p class="mt-6 max-w-xl text-lg text-muted">Clean fades, sharp lines, no waiting around.</p>
+      <div class="mt-8 flex flex-wrap items-center gap-3">
+        <a href="#book" class="btn-accent px-7 py-3 text-base">Book a cut</a>
+        <a href="#services" onclick="event.preventDefault();document.getElementById('services').scrollIntoView({behavior:'smooth'})" class="btn-ghost px-7 py-3 text-base">See prices</a>
+      </div>
+      <dl class="mt-14 grid max-w-2xl grid-cols-3 gap-6 border-t border-line pt-6">
+        <div><dt class="text-sm text-muted">Cuts from</dt><dd class="mt-1 text-2xl font-bold">$15</dd></div>
+        <div><dt class="text-sm text-muted">Rating</dt><dd class="mt-1 text-2xl font-bold">${avg.toFixed(1)}</dd></div>
+        <div><dt class="text-sm text-muted">Payment</dt><dd class="mt-1 text-2xl font-bold">In person</dd></div>
+      </dl>
+    </section>
+    <section id="services" class="border-t border-line bg-soft"><div class="mx-auto max-w-6xl px-5 py-16">
+      <div class="flex items-end justify-between gap-4"><h2 class="h2">Services</h2><p class="text-sm text-muted">Pay at the chair. Cash or card.</p></div>
+      <ul class="mt-8 grid gap-3 sm:grid-cols-2">${services.map(s => `
+        <li><a href="#book" data-svc="${s.id}" class="pick-svc group flex items-start justify-between gap-4 rounded-2xl border border-line bg-background p-5 transition-colors hover:border-foreground">
+          <div><p class="font-semibold">${s.name}</p><p class="mt-1 text-sm text-muted">${s.description}</p><p class="mt-3 text-xs font-medium text-muted">${s.duration} min</p></div>
+          <div class="text-right"><p class="text-lg font-bold">${money(s.price)}</p><p class="mt-3 text-xs font-semibold text-accent opacity-0 transition-opacity group-hover:opacity-100">Book →</p></div>
+        </a></li>`).join("")}</ul>
+    </div></section>
+    <section class="mx-auto max-w-6xl px-5 py-16">
+      <h2 class="h2">Recent work</h2>
+      <ul class="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-3">${gallery.map((g, i) => `
+        <li class="overflow-hidden rounded-2xl bg-soft"><div class="flex aspect-square items-end p-4 text-xs font-medium text-white/80" style="background:${tileColors[i]}">photo</div><p class="px-3 py-2 text-sm text-muted">${g}</p></li>`).join("")}</ul>
+    </section>
+    <section class="border-t border-line"><div class="mx-auto grid max-w-6xl gap-12 px-5 py-16 md:grid-cols-[1fr_320px]">
+      <div>
+        <div class="flex items-center gap-3"><h2 class="h2">Reviews</h2><span class="flex items-center gap-2 text-sm text-muted">${stars(avg)} ${avg.toFixed(1)} · ${reviews.length}</span></div>
+        <ul class="mt-6 space-y-4">${reviews.map(r => `<li class="card"><div class="flex items-center justify-between"><p class="font-semibold">${r.name}</p>${stars(r.rating)}</div><p class="mt-2 text-sm text-muted">${r.comment}</p></li>`).join("")}</ul>
+      </div>
+      <div><h2 class="h2">Hours</h2><ul class="mt-6 divide-y divide-line rounded-2xl border border-line">${[1,2,3,4,5,6,0].map(d => `
+        <li class="flex justify-between px-4 py-2.5 text-sm"><span>${WEEKDAYS[d]}</span><span class="${hours[d] ? "font-medium" : "text-muted"}">${hours[d] ? clock(hours[d][0]) + " – " + clock(hours[d][1]) : "Closed"}</span></li>`).join("")}</ul></div>
+    </div></section>`;
+  },
+
+  book() {
+    if (state.role === "guest") return screens.login(true);
+    const svc = services.find(s => s.id === state.service);
+    const step = (n, title, done, body) => `<section class="border-t border-line py-8"><h2 class="mb-5 flex items-center gap-3 text-lg font-semibold"><span class="flex h-7 w-7 items-center justify-center rounded-full text-xs font-bold ${done ? "bg-accent text-accent-ink" : "bg-foreground text-background"}">${done ? "✓" : n}</span>${title}</h2>${body}</section>`;
+    let html = `<div class="mx-auto max-w-4xl px-5 py-12"><p class="eyebrow">Book a cut</p><h1 class="h1 mt-2">Grab a chair.</h1><div class="mt-8"></div>`;
+    html += step(1, "Pick a service", !!svc, `<ul class="grid gap-2 sm:grid-cols-2">${services.map(s => {
+      const sel = s.id === state.service;
+      return `<li><button data-svc="${s.id}" class="pick-svc flex w-full items-center justify-between gap-3 rounded-xl border px-4 py-3 text-left transition-colors ${sel ? "border-foreground bg-foreground text-background" : "border-line hover:border-foreground"}"><span><span class="block font-semibold">${s.name}</span><span class="text-xs opacity-70">${s.duration} min</span></span><span class="font-bold">${money(s.price)}</span></button></li>`; }).join("")}</ul>`);
+    if (svc) {
+      html += step(2, "Pick a day", state.date !== null, `<ul class="-mx-5 flex gap-2 overflow-x-auto px-5 pb-2 sm:mx-0 sm:flex-wrap sm:px-0">${Array.from({ length: 21 }, (_, i) => {
+        const d = day(i), open = !!hours[d.getDay()] && !blocked.has(i), sel = i === state.date;
+        const [wd, rest] = fmtDay(d, true).split(", ");
+        const base = "flex w-[4.75rem] shrink-0 flex-col items-center rounded-xl border px-2 py-2.5 transition-colors";
+        const body = `<span class="text-xs font-medium uppercase tracking-wide opacity-70">${wd}</span><span class="mt-0.5 text-sm font-semibold">${rest}</span>`;
+        return `<li>${open ? `<button data-day="${i}" class="pick-day ${base} ${sel ? "border-foreground bg-foreground text-background" : "border-line hover:border-foreground"}">${body}</button>` : `<span title="Closed" class="${base} cursor-not-allowed border-dashed border-line text-muted">${body}</span>`}</li>`; }).join("")}</ul>`);
+    }
+    if (svc && state.date !== null) {
+      const slots = slotsFor(state.date, svc.duration);
+      html += step(3, "Pick a time · " + fmtDay(day(state.date)), false, slots.length === 0
+        ? `<p class="rounded-xl bg-soft px-4 py-3 text-sm text-muted">No open times left this day. Try another day.</p>`
+        : `<div class="space-y-6"><div class="grid grid-cols-3 gap-2 sm:grid-cols-5 md:grid-cols-6">${slots.map(m => `
+            <button data-time="${m}" class="pick-time rounded-xl border px-2 py-2.5 text-center text-sm font-medium transition-colors ${state.time === m ? "border-accent bg-accent text-accent-ink" : "border-line hover:border-foreground"}">${clock(m)}</button>`).join("")}</div>
+          <div><label class="label" for="note">Anything the barber should know? <span class="font-normal text-muted">(optional)</span></label>
+          <textarea id="note" rows="3" class="input" placeholder="e.g. skin fade, keep the top long"></textarea>
+          <p class="mt-2 text-xs text-muted">You pay in person after the cut. Free to cancel up to 2 hours before.</p></div>
+          <button id="confirm" class="btn-primary w-full sm:w-auto sm:px-10 ${state.time === null ? "opacity-50" : ""}">Confirm ${svc.name} · ${money(svc.price)}</button></div>`);
+    }
+    return html + `</div>`;
+  },
+
+  account() {
+    if (state.role === "guest") return screens.login(true);
+    const up = state.upcoming.slice().sort((a, b) => a.start - b.start);
+    return `<div class="mx-auto max-w-3xl px-5 py-12"><p class="eyebrow">Hi Alex</p><h1 class="h1 mt-2">My bookings</h1><div class="mt-8">${notice()}</div>
+      <section><div class="flex items-center justify-between"><h2 class="text-lg font-semibold">Upcoming</h2><a href="#book" class="btn-ghost btn-sm">New booking</a></div>
+      ${up.length === 0 ? `<p class="mt-4 rounded-2xl bg-soft px-5 py-6 text-sm text-muted">Nothing booked. <a href="#book" class="font-semibold text-foreground underline underline-offset-4">Book a cut</a></p>` :
+      `<ul class="mt-4 space-y-3">${up.map(a => `<li class="card"><div class="flex flex-wrap items-start justify-between gap-3"><div>
+        <p class="text-lg font-bold">${fmtDT(a.start)}</p>
+        <p class="text-sm text-muted">${a.service.name} · until ${fmtTime(new Date(a.start.getTime() + a.service.duration * 60000))} · ${money(a.service.price)} in person</p>
+        ${a.note ? `<p class="mt-2 text-sm">“${a.note}”</p>` : ""}</div>
+        <div class="flex gap-2"><a href="#book" class="btn-ghost btn-sm">Reschedule</a><button data-cancel="${a.id}" class="cancel btn-ghost btn-sm hover:border-accent hover:text-accent">Cancel</button></div></div></li>`).join("")}</ul>`}
+      </section>
+      <section class="mt-12"><h2 class="text-lg font-semibold">History</h2><ul class="mt-4 divide-y divide-line rounded-2xl border border-line">
+        <li class="p-5"><div class="flex flex-wrap items-center justify-between gap-2"><div><p class="font-semibold">Skin Fade</p><p class="text-sm text-muted">${fmtDT(at(day(-12), 630))}</p></div><span class="rounded-full bg-foreground px-3 py-1 text-xs font-semibold text-background">Completed</span></div>
+        ${state.reviewed ? `<div class="mt-3 flex items-center gap-2 text-sm text-muted">${stars(5)} <span>“Thanks for the review!”</span></div>` : `
+          <div class="mt-4 space-y-3 rounded-xl bg-soft p-4"><p class="text-sm font-semibold">How was your cut?</p>
+          <div class="flex gap-1">${[1,2,3,4,5].map(n => `<button data-rate="${n}" class="rate flex h-9 w-9 items-center justify-center rounded-full border border-line bg-background text-sm font-semibold">${n}★</button>`).join("")}</div>
+          <textarea rows="2" class="input" placeholder="Say a few words (optional)"></textarea><button id="post-review" class="btn-primary btn-sm">Post review</button></div>`}
+        </li>
+        <li class="p-5"><div class="flex flex-wrap items-center justify-between gap-2"><div><p class="font-semibold">Classic Cut</p><p class="text-sm text-muted">${fmtDT(at(day(-40), 840))}</p></div><span class="rounded-full bg-soft px-3 py-1 text-xs font-semibold text-muted line-through">Cancelled</span></div></li>
+      </ul></section></div>`;
+  },
+
+  admin() {
+    if (state.role !== "admin") return `<div class="mx-auto max-w-md px-5 py-20 text-center"><h1 class="h2">Barber only</h1><p class="mt-2 text-muted">Switch to “Barber” in the black bar at the top to see the admin pages.</p></div>`;
+    const tabs = [["bookings","Bookings"],["services","Services"],["hours","Hours"],["gallery","Gallery"]];
+    const d1 = nextOpen(0), d2 = nextOpen(d1 + 1);
+    const bookings = [
+      { d: d1, m: 600, who: "Marcus Thompson", phone: "(512) 555-0142", svc: "Skin Fade", end: 645, note: "" },
+      { d: d1, m: 660, who: "Diego Ramirez", phone: "(512) 555-0199", svc: "Cut + Beard", end: 720, note: "Beard a little shorter than last time" },
+      { d: d1, m: 840, who: "Jordan Kim", phone: "", svc: "Classic Cut", end: 870, note: "", status: "cancelled" },
+      { d: d2, m: 630, who: "Alex Rivera", phone: "(512) 555-0110", svc: "Skin Fade", end: 675, note: "Keep the top long" },
+    ];
+    let body = "";
+    if (state.adminTab === "bookings") {
+      const byDay = {}; bookings.forEach(b => (byDay[b.d] ||= []).push(b));
+      body = `<div class="mb-6 flex flex-wrap items-center justify-between gap-3"><p class="text-sm text-muted"><span class="font-semibold text-foreground">3</span> bookings · ${fmtDay(day(0), true)} – ${fmtDay(day(6), true)}</p>
+        <div class="flex gap-2"><button class="btn-ghost btn-sm">← Prev</button><button class="btn-ghost btn-sm">Today</button><button class="btn-ghost btn-sm">Next →</button></div></div>
+        <div class="space-y-8">${Object.entries(byDay).map(([d, list]) => `<section><h2 class="mb-3 text-sm font-semibold uppercase tracking-wide text-muted">${fmtDay(day(+d))}</h2>
+        <ul class="divide-y divide-line rounded-2xl border border-line">${list.map(b => `<li class="flex flex-wrap items-start gap-4 p-4 ${b.status === "cancelled" ? "opacity-50" : ""}">
+          <div class="w-20 shrink-0"><p class="font-bold">${clock(b.m)}</p><p class="text-xs text-muted">to ${clock(b.end)}</p></div>
+          <div class="min-w-0 flex-1"><p class="font-semibold">${b.who} <span class="font-normal text-muted">· ${b.svc}</span></p>${b.phone ? `<p class="text-sm text-muted">${b.phone}</p>` : ""}${b.note ? `<p class="mt-1 text-sm">“${b.note}”</p>` : ""}</div>
+          <div class="flex items-center gap-2">${b.status === "cancelled" ? `<span class="rounded-full bg-soft px-3 py-1 text-xs font-semibold text-muted">cancelled</span><button class="btn-ghost btn-sm">Undo</button>` : `<button class="btn-primary btn-sm">Done</button><button class="btn-ghost btn-sm">Cancel</button>`}</div>
+        </li>`).join("")}</ul></section>`).join("")}</div>`;
+    } else if (state.adminTab === "services") {
+      const fields = (s) => `<div><label class="label">Name</label><input class="input" value="${s?.name ?? ""}" placeholder="Skin Fade"></div>
+        <div><label class="label">Minutes</label><input type="number" class="input" value="${s?.duration ?? 30}"></div>
+        <div><label class="label">Price $</label><input type="number" class="input" value="${s?.price ?? ""}"></div>
+        <div><label class="label">Order</label><input type="number" class="input" value="${s ? services.indexOf(s) + 1 : 0}"></div>
+        <div class="sm:col-span-4"><label class="label">Description</label><input class="input" value="${s?.description ?? ""}" placeholder="What's included"></div>`;
+      body = `<ul class="space-y-3">${services.map(s => `<li><div class="card grid gap-3 sm:grid-cols-[1fr_6rem_6rem_4rem]">${fields(s)}
+        <div class="flex items-center justify-between gap-3 sm:col-span-4"><label class="flex items-center gap-2 text-sm"><input type="checkbox" checked class="h-4 w-4 accent-[var(--accent)]">Bookable</label><button class="btn-primary btn-sm">Save</button></div></div></li>`).join("")}</ul>
+        <h2 class="mt-12 mb-4 text-lg font-semibold">Add a service</h2><div class="card grid gap-3 sm:grid-cols-[1fr_6rem_6rem_4rem]">${fields()}<div class="sm:col-span-4"><button class="btn-accent btn-sm">Add service</button></div></div>`;
+    } else if (state.adminTab === "hours") {
+      const t = (m) => String(Math.floor(m/60)).padStart(2,"0") + ":" + String(m%60).padStart(2,"0");
+      body = `<div class="grid gap-12 md:grid-cols-[1fr_300px]"><section><h2 class="mb-1 text-lg font-semibold">Weekly hours</h2><p class="mb-4 text-sm text-muted">Customers can book any time that fits inside these hours.</p>
+        <ul class="divide-y divide-line rounded-2xl border border-line">${[1,2,3,4,5,6,0].map(d => `<li class="flex flex-wrap items-center gap-3 px-4 py-3">
+          <label class="flex w-36 items-center gap-2 text-sm font-medium"><input type="checkbox" ${hours[d] ? "checked" : ""} class="h-4 w-4 accent-[var(--accent)]">${WEEKDAYS[d]}</label>
+          <input type="time" value="${t(hours[d]?.[0] ?? 540)}" class="input w-32"><span class="text-sm text-muted">to</span><input type="time" value="${t(hours[d]?.[1] ?? 1020)}" class="input w-32"></li>`).join("")}</ul>
+        <button class="btn-primary mt-4">Save hours</button></section>
+        <section><h2 class="mb-1 text-lg font-semibold">Days off</h2><p class="mb-4 text-sm text-muted">No one can book on these dates.</p>
+        <div class="space-y-3"><input type="date" class="input"><input class="input" placeholder="Reason (optional)"><button class="btn-ghost btn-sm">Add day off</button></div>
+        <ul class="mt-6 divide-y divide-line rounded-2xl border border-line"><li class="flex items-center justify-between gap-2 px-4 py-2.5"><div><p class="text-sm font-medium">${fmtDay(day([...blocked][0]))}</p><p class="text-xs text-muted">Vacation</p></div><button class="text-xs font-semibold text-muted hover:text-accent">Remove</button></li></ul></section></div>`;
+    } else {
+      body = `<div class="card flex flex-wrap items-end gap-3"><div class="min-w-[14rem] flex-1"><label class="label">Photo (JPG, PNG or WebP, under 5 MB)</label><input type="file" class="block w-full text-sm file:mr-3 file:rounded-full file:border-0 file:bg-foreground file:px-4 file:py-2 file:text-sm file:font-semibold file:text-background"></div>
+        <div class="min-w-[12rem] flex-1"><label class="label">Caption</label><input class="input" placeholder="Low taper fade"></div><button class="btn-accent">Upload</button></div>
+        <ul class="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4">${gallery.map((g, i) => `<li class="overflow-hidden rounded-2xl border border-line"><div class="aspect-square" style="background:${tileColors[i]}"></div>
+        <div class="flex items-center justify-between gap-2 px-3 py-2"><p class="truncate text-xs text-muted">${g}</p><button class="text-xs font-semibold text-muted hover:text-accent">Delete</button></div></li>`).join("")}</ul>`;
+    }
+    return `<div class="mx-auto max-w-5xl px-5 py-10"><p class="eyebrow">Barber admin</p><h1 class="h2 mt-2 mb-6">Run the shop</h1>
+      <nav class="-mx-5 flex gap-1 overflow-x-auto border-b border-line px-5 sm:mx-0 sm:px-0">${tabs.map(([k, l]) => `<button data-tab="${k}" class="admin-tab -mb-px border-b-2 px-3 py-2.5 text-sm font-semibold transition-colors ${state.adminTab === k ? "border-accent text-foreground" : "border-transparent text-muted hover:text-foreground"}">${l}</button>`).join("")}</nav>
+      <div class="pt-8">${notice()}${body}</div></div>`;
+  },
+
+  login(fromGate) { return authForm("login", fromGate); },
+  signup() { return authForm("signup"); },
+};
+
+function authForm(mode, fromGate) {
+  const login = mode === "login";
+  return `<div class="mx-auto w-full max-w-sm px-5 py-16">
+    <p class="eyebrow">${login ? "Welcome back" : "New here"}</p><h1 class="h2 mt-2">${login ? "Log in" : "Create an account"}</h1>
+    <p class="mt-2 text-sm text-muted">${fromGate ? "You need an account to book. " : ""}${login ? "Log in to book and manage your appointments." : "One quick account to book, reschedule and leave reviews."}</p>
+    <form id="auth" class="mt-8 space-y-4">
+      ${login ? "" : `<div><label class="label">Full name</label><input class="input" required></div><div><label class="label">Phone <span class="font-normal text-muted">(optional)</span></label><input class="input" type="tel"></div>`}
+      <div><label class="label">Email</label><input class="input" type="email" required></div>
+      <div><label class="label">Password</label><input class="input" type="password" minlength="6" required></div>
+      <button class="btn-primary w-full">${login ? "Log in" : "Create account"}</button>
+    </form>
+    <p class="mt-6 text-center text-sm text-muted">${login ? "No account yet? " : "Already have an account? "}<a href="#${login ? "signup" : "login"}" class="font-semibold text-foreground underline underline-offset-4">${login ? "Sign up" : "Log in"}</a></p></div>`;
+}
+
+// ---------------- render + events
+function render() {
+  const page = (location.hash.slice(1) || "home");
+  const nav = state.role === "guest"
+    ? `<a href="#login" class="rounded-full px-3 py-1.5 font-medium hover:bg-soft">Log in</a>`
+    : `${state.role === "admin" ? `<a href="#admin" class="rounded-full px-3 py-1.5 font-medium hover:bg-soft">Admin</a>` : ""}
+       <a href="#account" class="rounded-full px-3 py-1.5 font-medium hover:bg-soft">My bookings</a>
+       <button id="logout" class="rounded-full px-3 py-1.5 font-medium text-muted hover:bg-soft hover:text-foreground">Log out</button>`;
+  $("#nav").innerHTML = nav + `<a href="#book" class="btn-primary btn-sm ml-1">Book now</a>`;
+  $("#app").innerHTML = (screens[page] || screens.home)();
+  document.querySelectorAll(".role").forEach(b => b.className = `role rounded-full px-2.5 py-0.5 font-semibold ${b.dataset.role === state.role ? "bg-accent text-accent-ink" : "hover:bg-white/15"}` + (b.dataset.role === "guest" ? " ml-2" : ""));
+  state.banner = null;
+}
+
+document.addEventListener("click", (e) => {
+  const t = e.target.closest("button, a");
+  if (!t) return;
+  if (t.matches(".role")) { state.role = t.dataset.role; if (state.role === "admin" && !location.hash.includes("admin")) location.hash = "admin"; render(); }
+  else if (t.matches(".pick-svc")) { state.service = t.dataset.svc; state.time = null; if (location.hash !== "#book") return; render(); }
+  else if (t.matches(".pick-day")) { state.date = +t.dataset.day; state.time = null; render(); }
+  else if (t.matches(".pick-time")) { state.time = +t.dataset.time; render(); }
+  else if (t.id === "confirm" && state.time !== null) {
+    const svc = services.find(s => s.id === state.service);
+    state.upcoming.push({ id: "a" + Date.now(), service: svc, start: at(day(state.date), state.time), note: $("#note").value.trim() });
+    state.service = state.date = state.time = null;
+    state.banner = "You're booked. See you in the chair.";
+    location.hash = "account";
+  }
+  else if (t.matches(".cancel")) { state.upcoming = state.upcoming.filter(a => a.id !== t.dataset.cancel); state.banner = "Appointment cancelled."; render(); }
+  else if (t.matches(".rate")) { document.querySelectorAll(".rate").forEach(b => b.classList.toggle("bg-accent", +b.dataset.rate <= +t.dataset.rate)); document.querySelectorAll(".rate").forEach(b => b.classList.toggle("text-accent-ink", +b.dataset.rate <= +t.dataset.rate)); }
+  else if (t.id === "post-review") { state.reviewed = true; state.banner = "Thanks for the review!"; render(); }
+  else if (t.matches(".admin-tab")) { state.adminTab = t.dataset.tab; render(); }
+  else if (t.id === "logout") { state.role = "guest"; location.hash = "home"; render(); }
+  else if (t.tagName === "BUTTON" && t.closest("#app") && !t.closest("form")) { e.preventDefault(); }
+});
+document.addEventListener("submit", (e) => { e.preventDefault(); state.role = "customer"; location.hash = "book"; render(); });
+window.addEventListener("hashchange", () => { render(); window.scrollTo(0, 0); });
+render();
+</script>
+</body>
+</html>

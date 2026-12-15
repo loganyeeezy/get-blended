@@ -1,36 +1,65 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Get Blended
 
-## Getting Started
+Haircut booking for a solo barber. Customers sign up, pick a service, day and time, and manage their bookings. The barber runs the shop from an admin page. Payment is in person.
 
-First, run the development server:
+Built with Next.js, Supabase and Vercel. Made for MIS325.
+
+## Features
+
+- **Customers:** sign up / log in (email + password, no email confirmation), book a service at an open time with an optional note, see upcoming and past bookings, cancel or reschedule up to 2 hours before, review completed visits.
+- **Barber (admin):** see the week's bookings with customer name, phone and note; mark them done or cancelled; edit services and prices; set weekly hours and days off; upload gallery photos.
+- **Home page:** services and prices, gallery, reviews with average rating, opening hours.
+
+Times are in `America/Chicago`. To change the name, time zone or rules, edit `lib/config.ts` (and `shop_tz()` in `supabase/schema.sql` for the time zone).
+
+## Setup
+
+### 1. Supabase
+
+1. Create a project at [supabase.com](https://supabase.com).
+2. **SQL Editor → New query:** paste all of `supabase/schema.sql`, run it. Then do the same with `supabase/seed.sql` for sample services and hours.
+3. **Authentication → Sign In / Providers → Email:** turn **off** "Confirm email".
+4. **Project Settings → API:** copy the Project URL and the publishable (anon) key.
+
+### 2. Run locally
 
 ```bash
+cp .env.example .env.local   # then paste the URL and key into .env.local
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 3. Make yourself the barber
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Sign up in the app, then in Supabase **SQL Editor** run (with your email):
 
-## Learn More
+```sql
+update public.profiles set is_admin = true
+where id = (select id from auth.users where email = 'you@example.com');
+```
 
-To learn more about Next.js, take a look at the following resources:
+Log out and back in; an **Admin** link appears in the header.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### 4. Deploy
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. Push this folder to a new GitHub repository.
+2. In [Vercel](https://vercel.com): **Add New → Project**, import the repo.
+3. Add the two environment variables from `.env.local` (`NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`) and deploy.
 
-## Deploy on Vercel
+## How it's built
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+| Path | What it does |
+| --- | --- |
+| `app/page.tsx` | Home page |
+| `app/book/` | 3-step booking flow and its server action |
+| `app/account/` | Customer bookings, cancel, reschedule, reviews |
+| `app/admin/` | Barber pages: bookings, services, hours, gallery |
+| `app/(auth)/` | Log in, sign up, log out |
+| `lib/slots.ts` | Works out free start times for a day |
+| `lib/time.ts` | Shop time zone and date formatting |
+| `proxy.ts` | Refreshes the login session; sends signed-out visitors to log in |
+| `supabase/schema.sql` | Tables, security rules, booking checks, photo storage |
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The database enforces the rules too, not just the pages: Row Level Security limits who sees and changes what, a trigger checks every booking is in the future, inside opening hours, not on a day off and (for customers) changed only more than 2 hours ahead, and an exclusion constraint stops two bookings overlapping.
