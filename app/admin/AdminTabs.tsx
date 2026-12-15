@@ -8,6 +8,7 @@ const TABS = [
   { href: "/admin/services", label: "Services" },
   { href: "/admin/hours", label: "Hours" },
   { href: "/admin/gallery", label: "Gallery" },
+  { href: "/admin/shop", label: "Shop" },
 ];
 
 export default function AdminTabs() {

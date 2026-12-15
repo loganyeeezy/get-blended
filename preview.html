@@ -32,7 +32,7 @@
 
 <footer class="border-t border-line">
   <div class="mx-auto flex max-w-6xl flex-col gap-2 px-5 py-8 text-sm text-muted sm:flex-row sm:items-center sm:justify-between">
-    <p><span class="font-semibold text-foreground">Get Blended</span> · Austin, TX · Pay in person</p>
+    <p><span class="font-semibold text-foreground">Get Blended</span> · Pay in person</p>
     <p class="font-medium text-foreground">Made for MIS325</p>
   </div>
 </footer>
@@ -49,7 +49,7 @@ const services = [
 ];
 const hours = { 0:null, 1:null, 2:[600,1140], 3:[600,1140], 4:[600,1140], 5:[600,1140], 6:[540,1020] };
 const reviews = [
-  { name: "Marcus T.", rating: 5, comment: "Cleanest fade I've had in Austin. Booked my next one before I left." },
+  { name: "Marcus T.", rating: 5, comment: "Cleanest fade I've had in years. Booked my next one before I left." },
   { name: "Diego R.", rating: 5, comment: "On time, quick, and the lineup is perfect." },
   { name: "Jordan K.", rating: 4, comment: "Great cut. Parking is a little tight but worth it." },
 ];
@@ -61,7 +61,7 @@ const nextOpen = (from) => { let n = from; while (!hours[day(n).getDay()]) n++; 
 const blocked = new Set([nextOpen(9)]);
 
 let state = {
-  role: "customer", service: null, date: null, time: null, banner: null, adminTab: "bookings", reviewed: false,
+  role: "customer", location: "", service: null, date: null, time: null, banner: null, adminTab: "bookings", reviewed: false,
   upcoming: [{ id: "a1", service: services[1], start: at(day(nextOpen(2)), 660), note: "Keep the top long" }],
 };
 
@@ -94,7 +94,7 @@ const screens = {
   home() {
     return `
     <section class="mx-auto max-w-6xl px-5 pb-16 pt-14 sm:pt-24">
-      <p class="eyebrow">Solo barber · Austin, TX</p>
+      <p class="eyebrow">Solo barber${state.location ? " · " + state.location : ""}</p>
       <h1 class="mt-4 max-w-4xl text-6xl font-bold leading-[0.95] tracking-tighter sm:text-8xl">Get <span class="text-accent">blended.</span></h1>
       <p class="mt-6 max-w-xl text-lg text-muted">Clean fades, sharp lines, no waiting around.</p>
       <div class="mt-8 flex flex-wrap items-center gap-3">
@@ -185,7 +185,7 @@ const screens = {
 
   admin() {
     if (state.role !== "admin") return `<div class="mx-auto max-w-md px-5 py-20 text-center"><h1 class="h2">Barber only</h1><p class="mt-2 text-muted">Switch to “Barber” in the black bar at the top to see the admin pages.</p></div>`;
-    const tabs = [["bookings","Bookings"],["services","Services"],["hours","Hours"],["gallery","Gallery"]];
+    const tabs = [["bookings","Bookings"],["services","Services"],["hours","Hours"],["gallery","Gallery"],["shop","Shop"]];
     const d1 = nextOpen(0), d2 = nextOpen(d1 + 1);
     const bookings = [
       { d: d1, m: 600, who: "Marcus Thompson", phone: "(512) 555-0142", svc: "Skin Fade", end: 645, note: "" },
@@ -223,6 +223,10 @@ const screens = {
         <section><h2 class="mb-1 text-lg font-semibold">Days off</h2><p class="mb-4 text-sm text-muted">No one can book on these dates.</p>
         <div class="space-y-3"><input type="date" class="input"><input class="input" placeholder="Reason (optional)"><button class="btn-ghost btn-sm">Add day off</button></div>
         <ul class="mt-6 divide-y divide-line rounded-2xl border border-line"><li class="flex items-center justify-between gap-2 px-4 py-2.5"><div><p class="text-sm font-medium">${fmtDay(day([...blocked][0]))}</p><p class="text-xs text-muted">Vacation</p></div><button class="text-xs font-semibold text-muted hover:text-accent">Remove</button></li></ul></section></div>`;
+    } else if (state.adminTab === "shop") {
+      body = `<div class="max-w-xl"><h2 class="mb-1 text-lg font-semibold">Location</h2>
+        <p class="mb-4 text-sm text-muted">Optional. Shown at the top of the home page, e.g. “Pullman, WA” or a street address. Leave it blank to show no location.</p>
+        <div class="space-y-3"><input id="loc" class="input" placeholder="No location shown" value="${state.location}"><button id="save-loc" class="btn-primary">Save</button></div></div>`;
     } else {
       body = `<div class="card flex flex-wrap items-end gap-3"><div class="min-w-[14rem] flex-1"><label class="label">Photo (JPG, PNG or WebP, under 5 MB)</label><input type="file" class="block w-full text-sm file:mr-3 file:rounded-full file:border-0 file:bg-foreground file:px-4 file:py-2 file:text-sm file:font-semibold file:text-background"></div>
         <div class="min-w-[12rem] flex-1"><label class="label">Caption</label><input class="input" placeholder="Low taper fade"></div><button class="btn-accent">Upload</button></div>
@@ -283,6 +287,7 @@ document.addEventListener("click", (e) => {
   else if (t.matches(".cancel")) { state.upcoming = state.upcoming.filter(a => a.id !== t.dataset.cancel); state.banner = "Appointment cancelled."; render(); }
   else if (t.matches(".rate")) { document.querySelectorAll(".rate").forEach(b => b.classList.toggle("bg-accent", +b.dataset.rate <= +t.dataset.rate)); document.querySelectorAll(".rate").forEach(b => b.classList.toggle("text-accent-ink", +b.dataset.rate <= +t.dataset.rate)); }
   else if (t.id === "post-review") { state.reviewed = true; state.banner = "Thanks for the review!"; render(); }
+  else if (t.id === "save-loc") { state.location = $("#loc").value.trim(); state.banner = state.location ? "Location saved." : "Location removed. The home page won't show one."; render(); }
   else if (t.matches(".admin-tab")) { state.adminTab = t.dataset.tab; render(); }
   else if (t.id === "logout") { state.role = "guest"; location.hash = "home"; render(); }
   else if (t.tagName === "BUTTON" && t.closest("#app") && !t.closest("form")) { e.preventDefault(); }

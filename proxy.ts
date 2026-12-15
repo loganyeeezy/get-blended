@@ -40,7 +40,10 @@ export async function proxy(request: NextRequest) {
   } = await supabase.auth.getUser();
 
   const path = request.nextUrl.pathname;
-  if (!user && LOGIN_REQUIRED.some((p) => path === p || path.startsWith(p + "/"))) {
+  // Form submissions (server actions) check the login themselves and redirect
+  // properly; a redirect here would break them.
+  const isAction = request.method === "POST" && request.headers.has("next-action");
+  if (!user && !isAction && LOGIN_REQUIRED.some((p) => path === p || path.startsWith(p + "/"))) {
     const loginUrl = request.nextUrl.clone();
     loginUrl.pathname = "/login";
     loginUrl.search = `?next=${encodeURIComponent(path + request.nextUrl.search)}`;

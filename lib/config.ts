@@ -3,7 +3,6 @@ export const SHOP = {
   name: "Get Blended",
   tagline: "Clean fades, sharp lines, no waiting around.",
   barber: "Your barber",
-  address: "Austin, TX",
   // All appointment times are shown and checked in this time zone.
   timeZone: "America/Chicago",
   // Customers can't cancel or reschedule within this many hours of the start.

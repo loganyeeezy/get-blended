@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { createClient } from "@/lib/supabase/server";
-import { galleryUrl, getSchedule } from "@/lib/data";
+import { galleryUrl, getSchedule, getShopSettings } from "@/lib/data";
 import { SHOP, WEEKDAYS } from "@/lib/config";
 import { formatClock, formatPrice } from "@/lib/time";
 import Stars from "@/components/Stars";
@@ -8,12 +8,13 @@ import type { GalleryPhoto, Review, Service } from "@/lib/types";
 
 export default async function Home() {
   const supabase = await createClient();
-  const [{ data: services }, { data: photos }, { data: reviews }, { hours }] =
+  const [{ data: services }, { data: photos }, { data: reviews }, { hours }, { location }] =
     await Promise.all([
       supabase.from("services").select("*").eq("active", true).order("sort_order"),
       supabase.from("gallery_photos").select("*").order("created_at", { ascending: false }).limit(9),
       supabase.from("reviews").select("*").order("created_at", { ascending: false }).limit(50),
       getSchedule(),
+      getShopSettings(),
     ]);
 
   const svc = (services ?? []) as Service[];
@@ -26,7 +27,7 @@ export default async function Home() {
     <>
       {/* Hero */}
       <section className="mx-auto max-w-6xl px-5 pb-16 pt-14 sm:pt-24">
-        <p className="eyebrow">Solo barber · {SHOP.address}</p>
+        <p className="eyebrow">Solo barber{location && ` · ${location}`}</p>
         <h1 className="mt-4 max-w-4xl text-6xl font-bold leading-[0.95] tracking-tighter sm:text-8xl">
           Get <span className="text-accent">blended.</span>
         </h1>

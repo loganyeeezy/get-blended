@@ -145,3 +145,13 @@ export async function deletePhoto(formData: FormData) {
   if (error) done("/admin/gallery", undefined, error.message);
   done("/admin/gallery", "Photo removed.");
 }
+
+// ---------- shop details
+
+export async function saveShopSettings(formData: FormData) {
+  const supabase = await admin();
+  const location = String(formData.get("location") ?? "").trim().slice(0, 120);
+  const { error } = await supabase.from("shop_settings").upsert({ id: 1, location });
+  if (error) done("/admin/shop", undefined, error.message);
+  done("/admin/shop", location ? "Location saved." : "Location removed. The home page won't show one.");
+}

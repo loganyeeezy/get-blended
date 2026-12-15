@@ -212,6 +212,14 @@ create table if not exists public.gallery_photos (
   created_at timestamptz not null default now()
 );
 
+-- ---------------------------------------------------------------- shop settings
+-- One row of shop details the barber edits on the admin Shop tab.
+create table if not exists public.shop_settings (
+  id int primary key default 1 check (id = 1),
+  location text not null default '' check (char_length(location) <= 120)
+);
+insert into public.shop_settings (id) values (1) on conflict (id) do nothing;
+
 -- ---------------------------------------------------------------- security
 alter table public.profiles enable row level security;
 alter table public.services enable row level security;
@@ -220,6 +228,7 @@ alter table public.blocked_dates enable row level security;
 alter table public.appointments enable row level security;
 alter table public.reviews enable row level security;
 alter table public.gallery_photos enable row level security;
+alter table public.shop_settings enable row level security;
 
 -- Customers may edit their name and phone, never is_admin.
 revoke update on public.profiles from anon, authenticated;
@@ -236,7 +245,7 @@ create policy "profiles: own update" on public.profiles
 do $$
 declare t text;
 begin
-  foreach t in array array['services', 'weekly_hours', 'blocked_dates', 'gallery_photos'] loop
+  foreach t in array array['services', 'weekly_hours', 'blocked_dates', 'gallery_photos', 'shop_settings'] loop
     execute format('drop policy if exists "%1$s: public read" on public.%1$s', t);
     execute format('create policy "%1$s: public read" on public.%1$s for select using (true)', t);
     execute format('drop policy if exists "%1$s: admin write" on public.%1$s', t);

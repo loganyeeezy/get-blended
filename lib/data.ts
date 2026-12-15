@@ -98,6 +98,13 @@ export async function getDaySlots(
   });
 }
 
+// Shop details the barber sets on the admin Shop tab.
+export async function getShopSettings() {
+  const supabase = await createClient();
+  const { data } = await supabase.from("shop_settings").select("location").eq("id", 1).maybeSingle();
+  return { location: (data?.location as string | undefined)?.trim() ?? "" };
+}
+
 export function galleryUrl(path: string) {
   return `${process.env.NEXT_PUBLIC_SUPABASE_URL}/storage/v1/object/public/gallery/${path}`;
 }

@@ -7,7 +7,7 @@ Built with Next.js, Supabase and Vercel. Made for MIS325.
 ## Features
 
 - **Customers:** sign up / log in (email + password, no email confirmation), book a service at an open time with an optional note, see upcoming and past bookings, cancel or reschedule up to 2 hours before, review completed visits.
-- **Barber (admin):** see the week's bookings with customer name, phone and note; mark them done or cancelled; edit services and prices; set weekly hours and days off; upload gallery photos.
+- **Barber (admin):** see the week's bookings with customer name, phone and note; mark them done or cancelled; edit services and prices; set weekly hours and days off; upload gallery photos; set an optional shop location (Shop tab). No location is shown until one is entered.
 - **Home page:** services and prices, gallery, reviews with average rating, opening hours.
 
 Times are in `America/Chicago`. To change the name, time zone or rules, edit `lib/config.ts` (and `shop_tz()` in `supabase/schema.sql` for the time zone).
